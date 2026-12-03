@@ -1,0 +1,16 @@
+id,nome,cidade,idade,salario,plano,data_cadastro
+1,Ana Silva,SP,34,4500,básico,2023-01-15
+2,Bruno Costa,Rio,,5200,Premium,2023-02-10
+3,Carla Souza,sp,29,3800,basico,2023-02-15
+4,Diego Lima,São Paulo,41,,Premium,2023-03-01
+1,Ana Silva,SP,34,4500,básico,2023-01-15
+6,Elena Rocha,RJ,200,6100,premium,2023-03-20
+7,Felipe Alves, Rio ,37,4900,Básico,2023-04-05
+8,Gabi Nunes,BH,45,999999,Premium,2023-04-12
+9,Hugo Dias,sp,,4200,basico,2023-05-01
+10,Igor Melo,RJ,52,5800,Premium,15/06/2023
+11,Julia Reis,BH,31,4100,básico,2023-06-20
+12,Katia Lopes,Sao Paulo,39,5100,PREMIUM,2023-07-02
+13,Lucas Pinto,rj,28,3900,Basico,2023-07-18
+14,Marina Cruz,BH,,4700,premium,2023-08-01
+1,Ana Silva,SP,34,4500,básico,2023-01-15

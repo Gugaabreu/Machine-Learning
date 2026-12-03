@@ -1,0 +1,13 @@
+e-mail;gratis;link;remetente_conhecido;classe
+E01;1;1;0;SPAM
+E02;1;1;0;SPAM
+E03;1;0;0;SPAM
+E04;0;1;0;SPAM
+E05;1;1;0;SPAM
+E06;0;0;1;legitimo
+E07;0;1;1;legitimo
+E08;0;0;1;legitimo
+E09;1;0;1;legitimo
+E10;0;0;0;legitimo
+E11;0;1;1;legitimo
+E12;1;0;1;legitimo
